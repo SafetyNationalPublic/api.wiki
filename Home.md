@@ -1,1 +1,1 @@
-Welcome to the SafetyNational FAQ's and apis documentation!
+Welcome to our api wiki.
