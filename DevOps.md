@@ -1,8 +1,6 @@
 ## Copado Service
 
-The following is a high level diagram of the service workflow,
-
-[Copado App Communication Diagram.pdf](https://github.com/SafetyNationalPublic/apis/wiki/docs/SNISDevopsCRM/CopadoAppCommunicationDiagram.pdf)
+The following is a high level diagram of the service workflow, [Copado App Communication Diagram.pdf](https://github.com/SafetyNationalPublic/apis/wiki/docs/SNISDevopsCRM/CopadoAppCommunicationDiagram.pdf)
 
 CopadoSync Endpoint
 
