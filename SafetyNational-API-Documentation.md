@@ -1,4 +1,4 @@
-Welcome to the SafetyNational api documentation! You'll find documentation for all our published apis which includes architectural overviews and detailed documentation on api interfaces including inputs/outputs as well as payload validations.  If you'd like to look at sample code and FAQ's, follow this link, https://github.com/SafetyNationalPublic/apis
+Welcome to the SafetyNational api documentation! You'll find documentation for all our published apis which includes architectural overviews and detailed documentation on api interfaces including inputs/outputs as well as payload validations.  You can also look at <a href="https://github.com/SafetyNationalPublic/apis">sample code</a> and <a href="https://github.com/SafetyNationalPublic/apis">FAQ's</a>. 
 
 ## Echo API
 
