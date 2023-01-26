@@ -1,1 +1,1 @@
-<img src="https://github.com/SafetyNationalPublic/apis/wiki/docs/SN_2018_Logo.svg" width="150" height="150">
+<img src="https://github.com/SafetyNationalPublic/apis/wiki/docs/SN_2018_Logo.svg" width="150" height="150"> You can also go back to our developer portal at, <a href="https://api-sandbox-cus.developer.azure-api.net/">Developer Portal</a>
