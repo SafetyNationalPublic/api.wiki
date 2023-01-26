@@ -1,0 +1,1 @@
+[EchoAPI-Specification.docx](https://github.com/SafetyNationalPublic/apis/wiki/docs/EchoAPI/EchoAPI-Specification.docx)
