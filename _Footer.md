@@ -1,1 +1,1 @@
-Navigate back to our <a href="https://api-sandbox-cus.developer.azure-api.net/">Developer Portal</a>
+Navigate back to our <a href="https://apidev-portal.safetynational.com/">Developer Portal</a>
